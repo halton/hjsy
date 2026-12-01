@@ -1,0 +1,24 @@
+{
+  "name": "hjsy-ashen-hunting-grounds",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "《灰烬狩域》主狩猎模式 — Three.js 跨端 3D 动作狩猎游戏",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "node scripts/build-all.mjs",
+    "audit": "node scripts/audit-compliance.mjs",
+    "verify": "node scripts/verify-and-icon.mjs",
+    "record": "node scripts/record-showcase.mjs"
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.170.0",
+    "playwright-core": "^1.49.0",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  }
+}
