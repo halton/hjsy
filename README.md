@@ -4,6 +4,7 @@
 
 - **在线即玩 (GitHub Pages)**：<https://halton.github.io/hjsy/>
 - **独立单文件分发版**：`dist/hjsy-灰烬狩域-v1.0.0.html`（零外部依赖，支持本地双击或直接转发打开游玩）
+- **One-Shot 开发提示词与执行计划**：[`PROMPT.md`](./PROMPT.md)
 
 ## 核心玩法与特色
 
